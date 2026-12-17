@@ -1,0 +1,12 @@
+#!/bin/sh
+# Copia de seguridad de Engram: exporta las memorias nuevas del proyecto a .engram/
+# y las mete en este mismo commit. El proyecto es el nombre de la carpeta del repositorio.
+# OJO: las memorias quedan dentro del repositorio. No usarlo en un repositorio público.
+# Si en la máquina no está Engram, no hace nada.
+ENGRAM="$HOME/.engram/bin/engram.exe"
+[ -f "$ENGRAM" ] || ENGRAM="$(command -v engram 2>/dev/null)"
+[ -n "$ENGRAM" ] || exit 0
+PROYECTO="$(basename "$(git rev-parse --show-toplevel)")"
+ENGRAM_NO_UPDATE_CHECK=1 "$ENGRAM" sync --project "$PROYECTO" >/dev/null 2>&1 || exit 0
+git add .engram/ 2>/dev/null
+exit 0
