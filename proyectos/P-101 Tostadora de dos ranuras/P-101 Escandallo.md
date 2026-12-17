@@ -2,7 +2,7 @@
 tipo: documento
 proyecto: "[[P-101 Tostadora de dos ranuras]]"
 departamento:
-version: 1
+version: 2
 original: "[[CLING-escandallo.docx]]"
 ---
 
@@ -29,10 +29,11 @@ Volumen de referencia: prototipo, de 1 a 10 unidades. Precios sin IVA ni portes.
 
 **Desembolso real respetando compras mínimas:** 39,62 € + 6,55 £, porque F1, K1 y U3 solo se venden en paquetes.
 
-Dos salvedades sobre estas líneas:
+Tres salvedades sobre estas líneas:
 
 - El cable X1 con precio es de 3 × 1,5 mm², mayor que los 3 × 0,75 mm² del diseño. Sirve para prototipo; no se localizó precio publicado de uno de 0,75 mm² con extremo libre.
 - El ATtiny404 y el Omron G5LE son propuestas de pieza concretas para poder dar precio. El documento de diseño solo fija sus características.
+- El relé K1 con precio tiene un contacto de 10 A, mayor que los 5 A del diseño.
 
 ## 2. Piezas a medida, a cotizar
 
@@ -71,3 +72,4 @@ Son piezas de catálogo de cualquier distribuidor (RS, Farnell, Mouser, DigiKey,
 | Versión | Fecha | Qué cambia | Propuesta |
 | ------- | ----- | ---------- | --------- |
 | 1       |       |            |           |
+| 2       | 2026-12-17 | Se aclara que el relé K1 con precio tiene un contacto de 10 A y el diseño pide 5 A | [[P-101 Aclarar el contacto del relé K1 en el escandallo]] |

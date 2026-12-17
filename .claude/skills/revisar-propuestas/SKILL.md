@@ -20,7 +20,7 @@ Una `revisada` se vuelve a revisar solo si lo piden, y la revisión nueva sustit
    - otros sitios con el valor antiguo, también escrito de otra forma (5 A, 5 amperios) o por su referencia (K1, P-101-R13);
    - requisitos, límites y cálculos que el valor nuevo incumple o deja sin validez;
    - otras propuestas sin aplicar que tocan lo mismo.
-3. **Ver qué habría que volver a mirar:** cálculos, ensayos, precios, imágenes y documentos que dependen del que cambia, según «Quién depende de quién» en la ficha. También lo que la propuesta deja en «Lo que no hemos mirado».
+3. **Ver qué habría que volver a mirar:** cálculos, ensayos, precios, imágenes y documentos que dependen del que cambia, según «Quién depende de quién» en la ficha. También lo que la propuesta deja en «Lo que no hemos mirado». De cada punto se dice si frena la aprobación o puede esperar, y hasta cuándo. Si alguno la frena, la recomendación no puede ser «adelante».
 4. **Recomendar** una de estas tres:
    - **Adelante:** no choca con nada, o lo que choca se arregla al aplicarla y está en la lista.
    - **Falta un dato:** no se puede saber si es correcta. Se dice qué dato falta y dónde o a quién pedirlo.
@@ -40,7 +40,7 @@ Revisada por Claude el <AAAA-MM-DD>.
 
 **Habría que volver a mirar:**
 
-- <qué y por qué> ([[documento#sección]])
+- **<Frena la aprobación, o puede esperar hasta cuándo>:** <qué y por qué> ([[documento#sección]])
 ```
 
 Si no choca con nada, se escribe «Nada encontrado» y en qué documentos se ha buscado. Cada choque lleva su documento y su sección; lo que no se haya podido comprobar se dice, no se supone.

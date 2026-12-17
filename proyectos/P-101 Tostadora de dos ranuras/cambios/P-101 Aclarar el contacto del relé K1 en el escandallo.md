@@ -3,9 +3,9 @@ tipo: propuesta de cambio
 proyecto: "[[P-101 Tostadora de dos ranuras]]"
 propone: Claude
 fecha: 2026-12-17
-estado: propuesta
-decide:
-fecha_decision:
+estado: aplicada
+decide: Pedro Hernandez
+fecha_decision: 2026-12-17
 ---
 
 ## Qué proponemos
@@ -50,4 +50,26 @@ La alternativa es subir el contacto a 10 A en las secciones 8.3 y 9 del diseño.
 
 ## Revisión
 
+Revisada por Claude el 2026-12-17.
+
+**Recomendación: adelante.** El texto y los valores citados siguen en los documentos, y la frase nueva explica la diferencia sin cambiar el diseño ni el precio.
+
+**Choca con:**
+
+- Nada encontrado. Se ha buscado en los diez documentos de P-101, en sus dos imágenes y en las demás propuestas del proyecto.
+
+**Habría que volver a mirar:**
+
+- La tensión del contacto: el diseño pide 250 V~ y el escandallo solo da los 10 A. Se confirma en la hoja de datos del Omron G5LE-1A DC12 ([[P-101 Diseño base#9. Lista de componentes]], [[P-101 Escandallo#1. Piezas con precio publicado]]).
+- Los 10 A: los precios se tomaron sin abrir la ficha de cada producto ([[P-101 Escandallo#4. Cómo leer estos precios]]).
+- El consumo de la bobina: el control se estima en 0,15 A a 12 V, sin verificar, e incluye K1 ([[P-101 Diseño base#8.3 Dimensionado de componentes]]).
+
+Las tres comprobaciones son sobre la pieza elegida y hacen falta antes de comprarla, no para aplicar esta aclaración.
+
 ## Decisión
+
+Aprobada por Pedro Hernandez el 2026-12-17 y aplicada ese mismo día.
+
+- Documento cambiado: [[P-101 Escandallo]], que pasa a la versión 2.
+- Sitios añadidos al buscar: ninguno.
+- Queda por comprobar, antes de comprar el relé, lo que recoge «Revisión» sobre su hoja de datos.
