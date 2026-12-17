@@ -3,9 +3,9 @@ tipo: propuesta de cambio
 proyecto: "[[P-101 Tostadora de dos ranuras]]"
 propone: Pedro (Compras)
 fecha: 2026-12-17
-estado: revisada
-decide:
-fecha_decision:
+estado: aplicada
+decide: Marta Ruiz (Dirección)
+fecha_decision: 2026-12-17
 ---
 
 ## Qué proponemos
@@ -82,3 +82,11 @@ Revisada por Claude el 2026-12-17.
 Los textos que la propuesta da como actuales siguen en los documentos. El valor de 0,75 mm² no aparece en ningún otro sitio de los diez documentos ni en las dos imágenes, y no hay otra propuesta sin aplicar que toque el cable. No se ha consultado la norma ni la ficha del cable.
 
 ## Decisión
+
+Aprobada por Marta Ruiz (Dirección) el 2026-12-17 y aplicada ese mismo día, sin esperar a los dos datos que según «Revisión» frenaban la aprobación.
+
+- Documentos cambiados: [[P-101 Diseño base]], que pasa a la versión 2, y [[P-101 Escandallo]], que pasa a la versión 3.
+- Diferencia con lo propuesto: la salvedad del escandallo conserva el aviso de prototipo. Queda así: «El cable X1 con precio es de 3 × 1,5 mm², la misma sección que pide el diseño. El precio es para prototipo, de 1 a 10 unidades.»
+- Sitios añadidos al buscar: ninguno.
+- Queda por saber el precio para fabricar del cable de 3 × 1,5 mm² y la sección de P-101-C23, y por comprobar la sección mínima de la tabla de EN IEC 60335-1.
+- Queda por comprobar, en los plazos que da «Revisión», si el cable cabe en el pasacables, el antitracción y los terminales, la masa total y los ensayos que incluyen el cable.

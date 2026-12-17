@@ -2,7 +2,7 @@
 tipo: documento
 proyecto: "[[P-101 Tostadora de dos ranuras]]"
 departamento:
-version: 1
+version: 2
 original: "[[CLING-diseno-base.docx]]"
 ---
 
@@ -190,7 +190,7 @@ La corriente de 4,30 A es la referencia para dimensionar S1, F1 y el cable.
 
 | Componente | Solicitación | Elección |
 | --- | --- | --- |
-| Cable de red | 4,30 A máx. | 3 × 0,75 mm²; sección mínima según la tabla de EN IEC 60335-1 **[sin verificar]** |
+| Cable de red | 4,30 A máx. | 3 × 1,5 mm²; sección mínima según la tabla de EN IEC 60335-1 **[sin verificar]** |
 | Interruptor S1 | 4,30 A, 2 polos | 10 A, 250 V~, bipolar |
 | Fusible térmico F1 | 4,30 A | 10 A, 250 V~; temperatura de actuación a fijar tras el ensayo de calentamiento |
 | Contacto del relé K1 | 1,96 A resistivos (2,15 A a 253 V) | 5 A, 250 V~, bobina de 12 V |
@@ -209,7 +209,7 @@ Las referencias coinciden con las del esquema de la sección 5.
 
 | Ref. | Componente | Valor de diseño | Circuito |
 | --- | --- | --- | --- |
-| X1 | Cable de red con clavija tipo F | 3 × 0,75 mm² | Potencia |
+| X1 | Cable de red con clavija tipo F | 3 × 1,5 mm² | Potencia |
 | S1 | Interruptor bipolar accionado por el pestillo | 10 A, 250 V~ | Potencia |
 | F1 | Fusible térmico no rearmable | 10 A, 250 V~ | Potencia |
 | VR1 | Varistor | Para red de 230 V~ | Potencia |
@@ -286,3 +286,4 @@ De estas fuentes solo se han leído las fichas y vistas previas públicas, no el
 | Versión | Fecha | Qué cambia | Propuesta |
 | ------- | ----- | ---------- | --------- |
 | 1       |       |            |           |
+| 2       | 2026-12-17 | El cable de red X1 pasa de 3 × 0,75 mm² a 3 × 1,5 mm² | [[P-101 Subir la sección del cable de red en el diseño]] |
