@@ -17,3 +17,9 @@
 ## Cambios
 
 - Un cambio se escribe aparte, en `cambios`. El documento solo se toca cuando una persona lo aprueba con su nombre.
+
+## Memoria
+
+- Las decisiones sobre cómo se trabaja aquí se guardan en Engram, proyecto `demoobsidian`, con la skill `memoria`. No se duplican en la memoria de Claude Code.
+- Los datos de los proyectos no van en Engram: están en sus documentos.
+- El repositorio es público. Las memorias (`.engram/`) y los históricos de chats (`_chats/`) se quedan en local.

@@ -3,3 +3,9 @@
 .obsidian/workspace-mobile.json
 .obsidian/cache
 .trash/
+
+# Memoria de Claude e históricos de chats: solo en local, porque el repositorio es público
+.engram/
+_chats/
+.claude/settings.local.json
+__pycache__/
