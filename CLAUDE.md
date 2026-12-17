@@ -1,0 +1,19 @@
+# Vault de Obsidian del equipo de ingeniería
+
+## Dónde está cada cosa
+
+- Los documentos que valen están en `proyectos`, en Markdown. Hay una carpeta por proyecto, con su código y su nombre. La ficha del proyecto se llama igual que la carpeta, y los demás documentos llevan el código delante.
+- Dentro de cada proyecto, las imágenes van en `img` y las propuestas de cambio en `cambios`. Esas carpetas se crean cuando hagan falta.
+- Los originales están en `material`. Se leen y no se modifican nunca.
+- Los documentos se enlazan con `[[nombre]]`.
+
+## Consultas
+
+- Cada dato se contesta con su documento y su sección.
+- Si dos documentos no coinciden, se dan los dos valores y de dónde sale cada uno.
+- Si el dato no está, se dice que no está. No se rellena con lo que suele ser normal.
+- Una consulta se contesta y ya está. No cambia nada.
+
+## Cambios
+
+- Un cambio se escribe aparte, en `cambios`. El documento solo se toca cuando una persona lo aprueba con su nombre.
