@@ -1,7 +1,7 @@
 ---
 name: consultar
-description: Contesta preguntas sobre los proyectos del vault citando documento y sección, sin cambiar nada. Úsala siempre que alguien pregunte un dato (un valor, un precio, una fecha, un estado, un proveedor), el porqué de algo o quién lo decidió, aunque no diga el código del proyecto ni mencione el vault.
-allowed-tools: Read, Grep, Glob
+description: Contesta preguntas sobre los proyectos del vault citando documento y sección, sin cambiar ningún documento. Úsala siempre que alguien pregunte un dato (un valor, un precio, una fecha, un estado, un proveedor), el porqué de algo o quién lo decidió, aunque no diga el código del proyecto ni mencione el vault.
+allowed-tools: Read, Grep, Glob, ToolSearch, mcp__engram__mem_search, mcp__engram__mem_save
 ---
 
 # Consultar
@@ -21,6 +21,10 @@ Responde con lo que dicen los documentos de `proyectos`. No escribe en el vault:
 - Quién decidió un cambio está en `decide` y en la sección «Decisión» de la propuesta. Quien figura en `propone` no es quien decidió.
 - Un departamento en «Responsable» o «Lo vio» no es quien decidió. Si no consta quién fue, se dice que no consta.
 - El «Registro de cambios» de un proyecto viene del original y es distinto de las propuestas de `cambios`.
+
+## Guardar la consulta
+
+Antes de responder se guarda en Engram según la skill `memoria`: la pregunta y dónde está la respuesta, sin copiar el valor. Si solo se ha preguntado de qué proyecto se trata, aún no se guarda nada.
 
 ## Respuesta
 

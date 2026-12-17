@@ -12,7 +12,7 @@
 - Cada dato se contesta con su documento y su sección.
 - Si dos documentos no coinciden, se dan los dos valores y de dónde sale cada uno.
 - Si el dato no está, se dice que no está. No se rellena con lo que suele ser normal.
-- Una consulta se contesta y ya está. No cambia nada.
+- Una consulta no cambia ningún documento. Al contestarla se guarda en Engram, con la skill `memoria`.
 
 ## Cambios
 
@@ -21,5 +21,5 @@
 ## Memoria
 
 - Las decisiones sobre cómo se trabaja aquí se guardan en Engram, proyecto `demoobsidian`, con la skill `memoria`. No se duplican en la memoria de Claude Code.
-- Los datos de los proyectos no van en Engram: están en sus documentos.
+- Los datos de los proyectos no se copian en Engram: de una consulta se guarda la pregunta y en qué documento y sección está la respuesta.
 - El repositorio es público. Las memorias (`.engram/`) y los históricos de chats (`_chats/`) se quedan en local.
