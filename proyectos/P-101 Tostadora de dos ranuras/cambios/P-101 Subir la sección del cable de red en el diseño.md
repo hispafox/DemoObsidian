@@ -3,7 +3,7 @@ tipo: propuesta de cambio
 proyecto: "[[P-101 Tostadora de dos ranuras]]"
 propone: Pedro (Compras)
 fecha: 2026-12-17
-estado: propuesta
+estado: revisada
 decide:
 fecha_decision:
 ---
@@ -60,5 +60,25 @@ La alternativa es dejar el diseño en 3 × 0,75 mm² y pedir oferta de un cable 
 - Cuánto aumenta la masa total, que tiene un límite de 1,8 kg (P-101-R01 en [[P-101 Requisitos#Mecánica]]).
 
 ## Revisión
+
+Revisada por Claude el 2026-12-17.
+
+**Recomendación: falta un dato.** No se sabe cuánto cuesta para fabricar un cable de 3 × 1,5 mm², y el coste de materiales ya pasa del límite. Se pide a Conectores Brisamar, proveedor de P-101-C23, junto con la sección del cable que sirve hoy.
+
+**Choca con:**
+
+- El coste de materiales no puede pasar de 18 € (P-101-R31) y las piezas ya suman 19,08 €. Si el cable de 1,5 mm² cuesta más que los 1,80 € de P-101-C23, el exceso crece; con el de 6,08 € del escandallo serían 23,36 € ([[P-101 Requisitos#Fabricación]], [[P-101 Componentes#Coste]]).
+- El escandallo dice que el cable de 1,5 mm² «sirve para prototipo», no que sea el del producto. La propuesta ajusta el diseño a la pieza que tenía precio ([[P-101 Escandallo#1. Piezas con precio publicado]]).
+- El texto nuevo del escandallo quita el aviso «Sirve para prototipo», pero los 6,08 € siguen siendo un precio para 1 a 10 unidades. Si se aprueba, conviene conservar ese aviso ([[P-101 Escandallo]], «Volumen de referencia»).
+
+**Habría que volver a mirar:**
+
+- **Frena la aprobación:** el precio para fabricar del cable de 3 × 1,5 mm² y la sección de P-101-C23, que el documento no dice ([[P-101 Componentes#Piezas]]).
+- **Frena la aprobación:** la sección mínima de la tabla de EN IEC 60335-1, sin verificar. Si admite 0,75 mm² para 4,30 A, la norma no obliga al cambio; si pide más, el cambio hace falta aunque cueste más ([[P-101 Diseño base#8.3 Dimensionado de componentes]]).
+- **Puede esperar hasta los planos para prototipo (2026-12-29):** si el cable más grueso cabe en el pasacables, el antitracción y los terminales ([[P-101 Diseño base#7.4 Mecánicas y de uso]], [[P-101 Entregas#Hitos]]).
+- **Puede esperar hasta el prototipo:** la masa. El límite es de 1,8 kg y las dos muestras pesadas dan 1,56 y 1,67 kg (E-0001 y E-0002); no consta qué cable llevaban. Queda pendiente E-0003 ([[P-101 Ensayos]], P-101-R01 en [[P-101 Requisitos#Mecánica]]).
+- **Puede esperar hasta el informe de ensayos:** los ensayos de calentamiento y de conexión a red, que incluyen el cable, se hacen con la sección que se decida ([[P-101 Diseño base#10. Verificación y ensayos]]).
+
+Los textos que la propuesta da como actuales siguen en los documentos. El valor de 0,75 mm² no aparece en ningún otro sitio de los diez documentos ni en las dos imágenes, y no hay otra propuesta sin aplicar que toque el cable. No se ha consultado la norma ni la ficha del cable.
 
 ## Decisión
